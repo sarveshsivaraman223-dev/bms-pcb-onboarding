@@ -1,0 +1,469 @@
+ERC report (2026-10-12T11:07:34, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(43.18 mm, 355.60 mm): Symbol #VREG06 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(55.88 mm, 276.86 mm): Symbol #PWR04 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(72.39 mm, 256.54 mm): Symbol #VREG01 Pin 1 [Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(91.44 mm, 318.77 mm): Symbol R43 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(99.06 mm, 318.77 mm): Symbol R43 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(101.60 mm, 317.50 mm): Symbol TP1 Pin 1 [1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(267.97 mm, 157.48 mm): Symbol R101 Pin 2 [Passive, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(273.05 mm, 114.30 mm): Symbol #PWR0201 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 86.36 mm): Symbol U1 Pin 44 [NEG5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 91.44 mm): Symbol U1 Pin 47 [LDOIN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 96.52 mm): Symbol U1 Pin 48 [NPNB, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 101.60 mm): Symbol U1 Pin 1 [BAT, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 106.68 mm): Symbol U1 Pin 37 [REFHP, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 111.76 mm): Symbol U1 Pin 38 [AVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 114.30 mm): Symbol U1 Pin 45 [CVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(361.95 mm, 116.84 mm): Symbol U1 Pin 49 [DVDD, Power input, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'FS_4_Global_Footprint_Library'
+    ; warning
+    @(45.72 mm, 312.42 mm): Symbol J4 [Conn_01x02_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x02_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(45.72 mm, 312.42 mm): Symbol J4 [Conn_01x02_Pin]
+[footprint_link_issues]: The current configuration does not include the footprint library 'FS_4_Global_Footprint_Library'
+    ; warning
+    @(45.72 mm, 326.39 mm): Symbol J5 [Conn_01x05]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(45.72 mm, 472.44 mm): Symbol Q1 [ZXTN25100DGTA]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(45.72 mm, 472.44 mm): Symbol Q1 Pin 1 [1, Unspecified, Line]
+    @(132.08 mm, 205.74 mm): Symbol TP509 Pin TP [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(45.72 mm, 474.98 mm): Symbol Q1 Pin 2 [2, Unspecified, Line]
+    @(76.20 mm, 474.98 mm): Symbol Q1 Pin 3 [3, Unspecified, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(49.53 mm, 201.93 mm): Symbol TP501 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(49.53 mm, 201.93 mm): Symbol TP501 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library 'FS_4_Global_Footprint_Library'
+    ; warning
+    @(50.80 mm, 266.70 mm): Symbol J3 [Conn_01x05]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(52.07 mm, 99.06 mm): Symbol TP502 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(52.07 mm, 99.06 mm): Symbol TP502 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(52.07 mm, 149.86 mm): Symbol TP503 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(52.07 mm, 149.86 mm): Symbol TP503 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library 'FS_4_Global_Footprint_Library'
+    ; warning
+    @(68.58 mm, 314.96 mm): Symbol J6 [Conn_01x02_Pin]
+[lib_symbol_mismatch]: Symbol 'Conn_01x02_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(68.58 mm, 314.96 mm): Symbol J6 [Conn_01x02_Pin]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(76.20 mm, 472.44 mm): Symbol Q1 Pin 4 [4, Unspecified, Line]
+    @(80.01 mm, 472.44 mm): Symbol C602 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(76.20 mm, 474.98 mm): Symbol Q1 Pin 3 [3, Unspecified, Line]
+    @(93.98 mm, 104.14 mm): Symbol TP504 Pin TP [Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'GCM31MR72A224KA37L'
+    ; warning
+    @(80.01 mm, 472.44 mm): Symbol C602 [GCM31MR72A224KA37L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'GCM31MR72A224KA37L'
+    ; warning
+    @(80.01 mm, 472.44 mm): Symbol C602 [GCM31MR72A224KA37L]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(92.71 mm, 201.93 mm): Symbol TP508 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(92.71 mm, 201.93 mm): Symbol TP508 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(93.98 mm, 99.06 mm): Symbol TP504 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(93.98 mm, 99.06 mm): Symbol TP504 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(93.98 mm, 149.86 mm): Symbol TP505 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(93.98 mm, 149.86 mm): Symbol TP505 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW2010100RFKEF'
+    ; warning
+    @(96.52 mm, 472.44 mm): Symbol R603 [CRCW2010100RFKEF]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW2010100RFKEF'
+    ; warning
+    @(96.52 mm, 472.44 mm): Symbol R603 [CRCW2010100RFKEF]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW2010200RFKEF'
+    ; warning
+    @(130.81 mm, 472.44 mm): Symbol R604 [CRCW2010200RFKEF]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(132.08 mm, 200.66 mm): Symbol TP509 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(132.08 mm, 200.66 mm): Symbol TP509 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(135.89 mm, 99.06 mm): Symbol TP506 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(135.89 mm, 99.06 mm): Symbol TP506 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library '5012'
+    ; warning
+    @(135.89 mm, 149.86 mm): Symbol TP507 [5012]
+[lib_symbol_issues]: The current configuration does not include the symbol library '5012'
+    ; warning
+    @(135.89 mm, 149.86 mm): Symbol TP507 [5012]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(163.83 mm, 353.06 mm): Symbol R701 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(163.83 mm, 353.06 mm): Symbol R701 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(165.10 mm, 364.49 mm): Symbol R702 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(165.10 mm, 364.49 mm): Symbol R702 [CRCW08050000Z0EAHP]
+[multiple_net_names]: Both BAT and VC16 are attached to the same items; BAT will be used in the netlist
+    ; warning
+    @(245.11 mm, 106.68 mm): Global Label 'BAT'
+    @(168.91 mm, 472.44 mm): Global Label 'VC16'
+[footprint_link_issues]: The current configuration does not include the footprint library 'RC0603JR-070RL'
+    ; warning
+    @(186.69 mm, 269.24 mm): Symbol R703 [RC0603JR-070RL]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RC0603JR-070RL'
+    ; warning
+    @(186.69 mm, 269.24 mm): Symbol R703 [RC0603JR-070RL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'RC0603JR-070RL'
+    ; warning
+    @(187.96 mm, 240.03 mm): Symbol R704 [RC0603JR-070RL]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RC0603JR-070RL'
+    ; warning
+    @(187.96 mm, 240.03 mm): Symbol R704 [RC0603JR-070RL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'KiCad'
+    ; warning
+    @(191.77 mm, 356.87 mm): Symbol FL701 [744242471]
+[lib_symbol_issues]: The current configuration does not include the symbol library '744242471'
+    ; warning
+    @(191.77 mm, 356.87 mm): Symbol FL701 [744242471]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(198.12 mm, 340.36 mm): Symbol R705 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(198.12 mm, 340.36 mm): Symbol R705 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(198.12 mm, 375.92 mm): Symbol R706 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(198.12 mm, 375.92 mm): Symbol R706 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PESD1CAN,215'
+    ; warning
+    @(204.47 mm, 274.32 mm): Symbol D701 [PESD1CAN_215]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW060351R0JNEA'
+    ; warning
+    @(215.90 mm, 240.03 mm): Symbol R707 [CRCW060351R0JNEA]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW060351R0JNEA'
+    ; warning
+    @(215.90 mm, 240.03 mm): Symbol R707 [CRCW060351R0JNEA]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW060351R0JNEA'
+    ; warning
+    @(215.90 mm, 269.24 mm): Symbol R708 [CRCW060351R0JNEA]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW060351R0JNEA'
+    ; warning
+    @(215.90 mm, 269.24 mm): Symbol R708 [CRCW060351R0JNEA]
+[footprint_link_issues]: The current configuration does not include the footprint library '1206J2K00222KXR (1)'
+    ; warning
+    @(223.52 mm, 349.25 mm): Symbol C701 [1206J2K00222KXR]
+[lib_symbol_issues]: The current configuration does not include the symbol library '1206J2K00222KXR'
+    ; warning
+    @(223.52 mm, 349.25 mm): Symbol C701 [1206J2K00222KXR]
+[footprint_link_issues]: The current configuration does not include the footprint library '1206J2K00222KXR (1)'
+    ; warning
+    @(223.52 mm, 368.30 mm): Symbol C702 [1206J2K00222KXR]
+[lib_symbol_issues]: The current configuration does not include the symbol library '1206J2K00222KXR'
+    ; warning
+    @(223.52 mm, 368.30 mm): Symbol C702 [1206J2K00222KXR]
+[footprint_link_issues]: The current configuration does not include the footprint library '0430450200'
+    ; warning
+    @(234.95 mm, 407.67 mm): Symbol J701 [430450200]
+[lib_symbol_issues]: The current configuration does not include the symbol library '0430450200'
+    ; warning
+    @(234.95 mm, 407.67 mm): Symbol J701 [430450200]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(234.95 mm, 407.67 mm): Symbol J701 Pin 1 [1, Unspecified, Line]
+    @(165.10 mm, 364.49 mm): Symbol R702 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(234.95 mm, 410.21 mm): Symbol J701 Pin 2 [2, Unspecified, Line]
+    @(163.83 mm, 353.06 mm): Symbol R701 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(234.95 mm, 416.56 mm): Symbol J702 Pin 2 [2, Unspecified, Line]
+    @(457.20 mm, 350.52 mm): Symbol R721 Pin 2 [Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library '0430450200'
+    ; warning
+    @(234.95 mm, 419.10 mm): Symbol J702 [430450200]
+[lib_symbol_issues]: The current configuration does not include the symbol library '0430450200'
+    ; warning
+    @(234.95 mm, 419.10 mm): Symbol J702 [430450200]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(234.95 mm, 419.10 mm): Symbol J702 Pin 1 [1, Unspecified, Line]
+    @(457.20 mm, 361.95 mm): Symbol R722 Pin 2 [Passive, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(236.22 mm, 349.25 mm): Symbol R709 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(236.22 mm, 349.25 mm): Symbol R709 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(236.22 mm, 368.30 mm): Symbol R710 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(236.22 mm, 368.30 mm): Symbol R710 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CL10B221JB8NNNC'
+    ; warning
+    @(245.11 mm, 285.75 mm): Symbol C703 [CL10B221JB8NNNC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CL10B221JB8NNNC'
+    ; warning
+    @(245.11 mm, 285.75 mm): Symbol C703 [CL10B221JB8NNNC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'ERJ-3EKF30R0V'
+    ; warning
+    @(251.46 mm, 101.60 mm): Symbol R201 [ERJ-3EKF30R0V]
+[lib_symbol_issues]: The current configuration does not include the symbol library '2024-10-08_19-57-08'
+    ; warning
+    @(251.46 mm, 101.60 mm): Symbol R201 [ERJ-3EKF30R0V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CL10B221JB8NNNC'
+    ; warning
+    @(255.27 mm, 285.75 mm): Symbol C704 [CL10B221JB8NNNC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CL10B221JB8NNNC'
+    ; warning
+    @(255.27 mm, 285.75 mm): Symbol C704 [CL10B221JB8NNNC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'GCM188R72A103KA37J'
+    ; warning
+    @(269.24 mm, 111.76 mm): Symbol C201 [GCM188R72A103KA37J]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'GCM188R72A103KA37J'
+    ; warning
+    @(269.24 mm, 111.76 mm): Symbol C201 [GCM188R72A103KA37J]
+[footprint_link_issues]: The current configuration does not include the footprint library 'ERJ-3EKF1001V'
+    ; warning
+    @(271.78 mm, 247.65 mm): Symbol R711 [ERJ-3EKF1001V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ERJ-3EKF1001V'
+    ; warning
+    @(271.78 mm, 247.65 mm): Symbol R711 [ERJ-3EKF1001V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'C0603C105K8RACAUTO'
+    ; warning
+    @(297.18 mm, 109.22 mm): Symbol C207 [C0603C105K8RACAUTO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'C0603C105K8RACAUTO'
+    ; warning
+    @(297.18 mm, 109.22 mm): Symbol C207 [C0603C105K8RACAUTO]
+[footprint_link_issues]: The current configuration does not include the footprint library 'GCM155R71A104KA55D'
+    ; warning
+    @(306.07 mm, 83.82 mm): Symbol C208 [GCM155R71A104KA55D]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'GCM155R71A104KA55D'
+    ; warning
+    @(306.07 mm, 83.82 mm): Symbol C208 [GCM155R71A104KA55D]
+[footprint_link_issues]: The current configuration does not include the footprint library 'C2012X7R1A475M125AC'
+    ; warning
+    @(316.23 mm, 106.68 mm): Symbol C209 [C2012X7R1A475M125AC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'C2012X7R1A475M125AC'
+    ; warning
+    @(316.23 mm, 106.68 mm): Symbol C209 [C2012X7R1A475M125AC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'GCM155R71A104KA55D'
+    ; warning
+    @(321.31 mm, 78.74 mm): Symbol C202 [GCM155R71A104KA55D]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'GCM155R71A104KA55D'
+    ; warning
+    @(321.31 mm, 78.74 mm): Symbol C202 [GCM155R71A104KA55D]
+[footprint_link_issues]: The current configuration does not include the footprint library 'C0603C105K8RACAUTO'
+    ; warning
+    @(335.28 mm, 104.14 mm): Symbol C210 [C0603C105K8RACAUTO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'C0603C105K8RACAUTO'
+    ; warning
+    @(335.28 mm, 104.14 mm): Symbol C210 [C0603C105K8RACAUTO]
+[footprint_link_issues]: The current configuration does not include the footprint library 'C0603C105K8RACAUTO'
+    ; warning
+    @(342.90 mm, 73.66 mm): Symbol C205 [C0603C105K8RACAUTO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'C0603C105K8RACAUTO'
+    ; warning
+    @(342.90 mm, 73.66 mm): Symbol C205 [C0603C105K8RACAUTO]
+[footprint_link_issues]: The current configuration does not include the footprint library 'C0603C105K8RACAUTO'
+    ; warning
+    @(359.41 mm, 99.06 mm): Symbol C203 [C0603C105K8RACAUTO]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'C0603C105K8RACAUTO'
+    ; warning
+    @(359.41 mm, 99.06 mm): Symbol C203 [C0603C105K8RACAUTO]
+[multiple_net_names]: Both COMHP and COMMH_P are attached to the same items; COMHP will be used in the netlist
+    ; warning
+    @(363.22 mm, 240.03 mm): Global Label 'COMHP'
+    @(372.11 mm, 240.03 mm): Label 'COMMH_P'
+[footprint_link_issues]: The current configuration does not include the footprint library 'ERJ-3EKF1001V'
+    ; warning
+    @(372.11 mm, 247.65 mm): Symbol R712 [ERJ-3EKF1001V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ERJ-3EKF1001V'
+    ; warning
+    @(372.11 mm, 247.65 mm): Symbol R712 [ERJ-3EKF1001V]
+[multiple_net_names]: Both COMHN and COMMH_N are attached to the same items; COMHN will be used in the netlist
+    ; warning
+    @(363.22 mm, 269.24 mm): Global Label 'COMHN'
+    @(372.11 mm, 269.24 mm): Label 'COMMH_N'
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(384.81 mm, 132.08 mm): Symbol U1 [BQ79616PAPRQ1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(386.08 mm, 346.71 mm): Symbol R713 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(386.08 mm, 346.71 mm): Symbol R713 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(386.08 mm, 365.76 mm): Symbol R714 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(386.08 mm, 365.76 mm): Symbol R714 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CL10B221JB8NNNC'
+    ; warning
+    @(388.62 mm, 285.75 mm): Symbol C705 [CL10B221JB8NNNC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CL10B221JB8NNNC'
+    ; warning
+    @(388.62 mm, 285.75 mm): Symbol C705 [CL10B221JB8NNNC]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CL10B221JB8NNNC'
+    ; warning
+    @(398.78 mm, 285.75 mm): Symbol C706 [CL10B221JB8NNNC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CL10B221JB8NNNC'
+    ; warning
+    @(398.78 mm, 285.75 mm): Symbol C706 [CL10B221JB8NNNC]
+[footprint_link_issues]: The current configuration does not include the footprint library '1206J2K00222KXR (1)'
+    ; warning
+    @(398.78 mm, 346.71 mm): Symbol C707 [1206J2K00222KXR]
+[lib_symbol_issues]: The current configuration does not include the symbol library '1206J2K00222KXR'
+    ; warning
+    @(398.78 mm, 346.71 mm): Symbol C707 [1206J2K00222KXR]
+[footprint_link_issues]: The current configuration does not include the footprint library '1206J2K00222KXR (1)'
+    ; warning
+    @(398.78 mm, 365.76 mm): Symbol C708 [1206J2K00222KXR]
+[lib_symbol_issues]: The current configuration does not include the symbol library '1206J2K00222KXR'
+    ; warning
+    @(398.78 mm, 365.76 mm): Symbol C708 [1206J2K00222KXR]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(407.67 mm, 167.64 mm): Symbol U1 Pin 65 [PAD, Unspecified, Line]
+    @(408.94 mm, 167.64 mm): Symbol #PWR0203 Pin 1 [Power input, Line]
+[multiple_net_names]: Both AVSS and GND are attached to the same items; AVSS will be used in the netlist
+    ; warning
+    @(412.75 mm, 177.80 mm): Global Label 'AVSS'
+    @(417.83 mm, 144.78 mm): Symbol #PWR0207 Pin 1 [Power input, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(424.18 mm, 337.82 mm): Symbol R715 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(424.18 mm, 337.82 mm): Symbol R715 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(424.18 mm, 373.38 mm): Symbol R716 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(424.18 mm, 373.38 mm): Symbol R716 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW060351R0JNEA'
+    ; warning
+    @(427.99 mm, 240.03 mm): Symbol R717 [CRCW060351R0JNEA]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW060351R0JNEA'
+    ; warning
+    @(427.99 mm, 240.03 mm): Symbol R717 [CRCW060351R0JNEA]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW060351R0JNEA'
+    ; warning
+    @(427.99 mm, 269.24 mm): Symbol R718 [CRCW060351R0JNEA]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW060351R0JNEA'
+    ; warning
+    @(427.99 mm, 269.24 mm): Symbol R718 [CRCW060351R0JNEA]
+[footprint_link_issues]: The current configuration does not include the footprint library 'KiCad'
+    ; warning
+    @(430.53 mm, 354.33 mm): Symbol FL702 [744242471]
+[lib_symbol_issues]: The current configuration does not include the symbol library '744242471'
+    ; warning
+    @(430.53 mm, 354.33 mm): Symbol FL702 [744242471]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'PESD1CAN,215'
+    ; warning
+    @(434.34 mm, 274.32 mm): Symbol D702 [PESD1CAN_215]
+[footprint_link_issues]: The current configuration does not include the footprint library 'RC0603JR-070RL'
+    ; warning
+    @(455.93 mm, 240.03 mm): Symbol R719 [RC0603JR-070RL]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RC0603JR-070RL'
+    ; warning
+    @(455.93 mm, 240.03 mm): Symbol R719 [RC0603JR-070RL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'RC0603JR-070RL'
+    ; warning
+    @(457.20 mm, 269.24 mm): Symbol R720 [RC0603JR-070RL]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RC0603JR-070RL'
+    ; warning
+    @(457.20 mm, 269.24 mm): Symbol R720 [RC0603JR-070RL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(457.20 mm, 350.52 mm): Symbol R721 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(457.20 mm, 350.52 mm): Symbol R721 [CRCW08050000Z0EAHP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(457.20 mm, 361.95 mm): Symbol R722 [CRCW08050000Z0EAHP]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CRCW08050000Z0EAHP'
+    ; warning
+    @(457.20 mm, 361.95 mm): Symbol R722 [CRCW08050000Z0EAHP]
+
+ ** ERC messages: 148  Errors 16  Warnings 132
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

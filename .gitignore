@@ -1,0 +1,8 @@
+# KiCad project ignores
+*.lck
+~*
+fp-info-cache
+*-backups/
+_restore_backup_*/
+.history/
+*.kicad_prl
